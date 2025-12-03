@@ -24,3 +24,4 @@ python bot.py
 - Send a link from YouTube, TikTok, or Instagram.
 - Follow the on-screen buttons.
 "# videoblaze-working" 
+"# videoblaze-working-private" 
